@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To‑Do List App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>To‑Do List</h1>
+      <p class="subtitle">Add, complete, edit, and delete tasks</p>
+    </header>
+
+    <section class="card">
+      <form id="todoForm" class="form" autocomplete="off">
+        <label class="label" for="taskInput">New task</label>
+        <div class="row">
+          <input id="taskInput" type="text" placeholder="e.g., Finish assignment" />
+          <button id="addBtn" type="submit">Add</button>
+        </div>
+        <p id="error" class="error" aria-live="polite"></p>
+      </form>
+
+      <div class="toolbar">
+        <div class="filters" role="tablist" aria-label="Task filters">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="active" type="button">Active</button>
+          <button class="chip" data-filter="completed" type="button">Completed</button>
+        </div>
+        <button id="clearCompletedBtn" class="link-btn" type="button">Clear completed</button>
+      </div>
+
+      <ul id="list" class="list" aria-label="To-do items"></ul>
+
+      <footer class="footer">
+        <span id="count"></span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
